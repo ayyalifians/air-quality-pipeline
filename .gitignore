@@ -1,0 +1,9 @@
+.env
+__pycache__/
+data/raw/
+data/validated/
+data/processed/
+data/quarantine/
+data/state/
+data/*.duckdb
+data/alerts.log

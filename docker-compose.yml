@@ -1,0 +1,20 @@
+services:
+  airflow:
+    build: .
+    command: standalone
+    env_file: .env
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      PYTHONPATH: /opt/airflow
+      DATA_DIR: /opt/airflow/data
+      REPORT_DIR: /opt/airflow/reports
+    ports:
+      - "8081:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./src:/opt/airflow/src
+      - ./sql:/opt/airflow/sql
+      - ./tests:/opt/airflow/tests
+      - ./scripts:/opt/airflow/scripts
+      - ./data:/opt/airflow/data
+      - ./reports:/opt/airflow/reports

@@ -1,0 +1,14 @@
+{
+  "train_rows": 2815,
+  "test_rows": 705,
+  "baseline_persistence": {
+    "MAE": 9.442,
+    "RMSE": 12.315,
+    "R2": 0.807
+  },
+  "random_forest": {
+    "MAE": 8.766,
+    "RMSE": 11.623,
+    "R2": 0.828
+  }
+}
